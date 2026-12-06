@@ -9,7 +9,7 @@
 I turn plant and microbe biology into practical, data-driven answers for agriculture: greenhouse and field trials, machine learning, and clear insight for growers and product teams.
 
 ## Professional Summary
-Computational plant–microbe scientist with 13+ years of research in India, Israel and the USA, working on biologicals, crop nutrition and plant disease. I design greenhouse and field trials and run the analysis myself in R and Python (RNA-seq, WGCNA co-expression networks, ionomics, microbiome sequencing, machine learning). Currently a postdoctoral researcher at Penn State on the Gates Foundation–funded ENSA project, using machine learning to predict how well arbuscular mycorrhizal fungi colonize maize roots from transcriptome and metabolome data. Open to R&D roles in crop biologicals, seed and trait genomics, agri-biotech and contract research, in India or remote.
+Computational plant–microbe scientist with 13+ years of research in India, Israel and the USA, working on biologicals, crop nutrition and plant disease. I design greenhouse and field trials and run the analysis myself in R and Python (RNA-seq, WGCNA co-expression networks, ionomics, microbiome sequencing, machine learning). Currently a postdoctoral researcher at Penn State on the Gates Foundation–funded ENSA project, using machine learning to predict how well arbuscular mycorrhizal fungi colonize maize roots from transcriptome and metabolome data. Open to R&D roles in crop biologicals, seed and trait genomics, agri-biotech and contract research.
 
 **At a glance:** 13+ years in research · 11 papers and book chapters, plus a 2026 preprint · 380+ citations · h-index 8 · 30+ talks and posters · 4 students mentored · 5 crops (maize, soybean, alfalfa, tomato, sorghum) · 3 countries
 
@@ -60,7 +60,7 @@ More detail: [Research Experience](./research.md)
 *   **New poetry book.** निष्ठा (Nishtha), my second Hindi collection, written as Nripasha. [See the book](https://kavinripasha.dhruvadityasrivastava.com/)
 
 ## Get in touch
-Open to R&D roles in biologicals, crop science, seed and trait genomics, bioinformatics and ag-tech, in India or remote, and to research collaborations. Email: dhruvaditya88@gmail.com
+Open to R&D roles in biologicals, crop science, seed and trait genomics, bioinformatics and ag-tech, and to research collaborations. Email: dhruvaditya88@gmail.com
 
 ---
 
