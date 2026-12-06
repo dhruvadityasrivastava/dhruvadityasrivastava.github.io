@@ -2,16 +2,16 @@
 
 ![Banner Image](Img_D/banner.jpg)
 
-**Plant Scientist · Data Scientist · Ag R&D**
+**Computational Plant–Microbe Scientist · Data Science · Ag R&D**
 
-[Website](https://dhruvadityasrivastava.com/) | [Download CV](https://assets.zyrosite.com/mjEGMKX70givnpvx/dhruv-aditya-srivastava_cv-GfWUMWbb4IpTdUHq.pdf) | [LinkedIn](https://www.linkedin.com/in/dhruv-aditya-srivastava/) | [Google Scholar](https://shorturl.at/hYrV9) | [GitHub](https://github.com/dhruvadityasrivastava) | dhruvaditya88@gmail.com
+[Website](https://dhruvadityasrivastava.com/) | [Download CV](./assets/Dhruv_Aditya_Srivastava_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/dhruv-aditya-srivastava/) | [Google Scholar](https://shorturl.at/hYrV9) | [GitHub](https://github.com/dhruvadityasrivastava) | dhruvaditya88@gmail.com
 
 I turn plant and microbe biology into practical, data-driven answers for agriculture: greenhouse and field trials, machine learning, and clear insight for growers and product teams.
 
 ## Professional Summary
-Plant scientist with 12+ years of research in India, Israel and the USA, working on biologicals, crop nutrition and plant disease, and pairing crop trials with data science. Currently a postdoctoral researcher at Penn State studying how plant nutrition shapes the support maize gets from arbuscular mycorrhizal fungi. I design randomised greenhouse and field trials and analyse them in R and Python (RNA-seq, WGCNA co-expression networks, ionomics, microbiome sequencing, machine learning). Open to industry and academic roles.
+Computational plant–microbe scientist with 13+ years of research in India, Israel and the USA, working on biologicals, crop nutrition and plant disease. I design greenhouse and field trials and run the analysis myself in R and Python (RNA-seq, WGCNA co-expression networks, ionomics, microbiome sequencing, machine learning). Currently a postdoctoral researcher at Penn State on the Gates Foundation–funded ENSA project, using machine learning to predict how well arbuscular mycorrhizal fungi colonize maize roots from transcriptome and metabolome data. Open to R&D roles in crop biologicals, seed and trait genomics, agri-biotech and contract research, in India or remote.
 
-**At a glance:** 12+ years in research · 11 papers and book chapters, plus a 2026 preprint · 380+ citations · h-index 8 · 30+ talks and posters · 4 students mentored · 5 crops (maize, soybean, alfalfa, tomato, sorghum) · 3 countries
+**At a glance:** 13+ years in research · 11 papers and book chapters, plus a 2026 preprint · 380+ citations · h-index 8 · 30+ talks and posters · 4 students mentored · 5 crops (maize, soybean, alfalfa, tomato, sorghum) · 3 countries
 
 ## What I work on
 
@@ -32,16 +32,16 @@ I turn plant data into decisions: randomised greenhouse and field trials, analys
 *Where I can add value:* agricultural biologicals & inoculants · crop protection · ag-tech & precision agriculture · seed & breeding · greenhouse & controlled-environment farming · bioinformatics & data science
 
 ## Experience
-*   **2025 – now · Penn State University** - Postdoc on maize and arbuscular mycorrhizal fungi: how nutrition shapes the partnership, using RNA-seq and network analysis.
-*   **2022 – 2025 · University of Missouri** - Postdoc. Led three RNA-seq projects on drought stress, built WGCNA co-expression networks and ran ¹³C-labelling studies of nutrient exchange. Won a research grant and mentored four students.
-*   **2019 – 2022 · Hebrew University of Jerusalem** - Postdoc on fungus–plant–biocontrol transcriptomics; gene knockout, RNAi and overexpression in fungi and plants.
-*   **2018 – 2019 · Volcani Center (ARO), Israel** - Postdoc on how fungal and oomycete pathogens infect crops, plus microbiome analysis with QIIME.
-*   **2012 – 2018 · Hebrew University of Jerusalem** - PhD in Plant Sciences on how barley acclimates to heat and drought.
+*   **Oct 2025 – now · Penn State University** - Postdoc on maize and arbuscular mycorrhizal fungi in the Gates Foundation–funded ENSA project: machine learning on RNA-seq and metabolomics data to predict root colonization, and genetics to improve nutrient uptake.
+*   **Jul 2022 – Oct 2025 · University of Missouri** - Postdoc. Led three RNA-seq projects on drought stress, built WGCNA co-expression networks and ran ¹³C-labelling studies of nutrient exchange. Won a research grant and mentored four students.
+*   **Nov 2018 – May 2022 · Hebrew University of Jerusalem** - Postdoc on fungus–plant–biocontrol transcriptomics; gene knockout, RNAi and overexpression in fungi and plants.
+*   **Jan 2017 – Oct 2018 · Volcani Center (ARO), Israel** - Postdoc on how fungal and oomycete pathogens infect crops, plus microbiome analysis with QIIME.
+*   **Oct 2012 – Sep 2016 · Hebrew University of Jerusalem** - PhD in Plant Sciences on how barley acclimates to heat and drought (degree awarded January 2018).
 
 More detail: [Research Experience](./research.md)
 
 ## Education
-*   **Ph.D. in Plant Science in Agriculture** - The Hebrew University of Jerusalem, Israel (2012–2018)
+*   **Ph.D. in Plant Science in Agriculture** - The Hebrew University of Jerusalem, Israel (2012–2016; awarded 2018)
 *   **Post Graduate Program in Artificial Intelligence and Machine Learning** - The University of Texas at Austin, with Great Learning (2023–2024)
 *   **Master of Technology in Biotechnology** - Indian Institute of Technology (IIT) Guwahati, India (2010–2012)
 *   **Bachelor of Technology in Biotechnology** - National Institute of Technology (NIT) Durgapur, India (2006–2010)
@@ -60,7 +60,7 @@ More detail: [Research Experience](./research.md)
 *   **New poetry book.** निष्ठा (Nishtha), my second Hindi collection, written as Nripasha. [See the book](https://kavinripasha.dhruvadityasrivastava.com/)
 
 ## Get in touch
-Open to R&D, biologicals, crop science, data science and ag-tech roles, and to research collaborations. Email: dhruvaditya88@gmail.com
+Open to R&D roles in biologicals, crop science, seed and trait genomics, bioinformatics and ag-tech, in India or remote, and to research collaborations. Email: dhruvaditya88@gmail.com
 
 ---
 
