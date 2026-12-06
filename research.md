@@ -25,19 +25,19 @@
 *   Mentored four students: two graduate students, one post-graduate student and one undergraduate student.
 *   Awarded a postdoctoral grant of USD 1,500 for a project on nutrient resource allocation in mycorrhizal networks.
 
-### Post-Doctoral Researcher | The Hebrew University of Jerusalem, Israel (November 2018–May 2022)
+### Post-Doctoral Researcher | The Hebrew University of Jerusalem, Israel (February 2019–May 2022)
 *   Led transcriptomic studies of fungal–plant–biocontrol interactions.
 *   Developed constructs for gene knockout, RNAi silencing and overexpression in fungi and plants.
 *   Conducted protein expression and purification from *E. coli* and performed protein biochemical assays.
 *   Extensively used molecular biology techniques including cloning (Golden Gate, Gateway), quantitative PCR and Agrobacterium-mediated transformation.
 
-### Post-Doctoral Researcher | Volcani Center, ARO, Israel (January 2017–October 2018)
+### Post-Doctoral Researcher | Volcani Center, ARO, Israel (January 2018–January 2019)
 *   Deciphered pathogenicity mechanisms of phytopathogenic fungi and oomycetes using molecular and bioinformatic approaches.
 *   Conducted microbiome sampling and bioinformatic analysis using QIIME.
 *   Performed in vitro RNA synthesis and 18S RNA analysis.
 
 ## Theses
-*   **PhD, The Hebrew University of Jerusalem (2012–2016, awarded 2018):** Barley acclimation to heat and drought stress using proteomics and protein biochemistry.
+*   **PhD, The Hebrew University of Jerusalem (2012–2018):** Barley acclimation to heat and drought stress using proteomics and protein biochemistry.
 *   **M.Tech. in Biotechnology, IIT Guwahati (2010–2012, CGPA 8.95/10):** Calcium signalling genes in the circadian rhythms of *Neurospora crassa*.
 
 [back](./)

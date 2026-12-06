@@ -34,14 +34,14 @@ I turn plant data into decisions: randomised greenhouse and field trials, analys
 ## Experience
 *   **Oct 2025 – now · Penn State University** - Postdoc on maize and arbuscular mycorrhizal fungi in the Gates Foundation–funded ENSA project: machine learning on RNA-seq and metabolomics data to predict root colonization, and genetics to improve nutrient uptake.
 *   **Jul 2022 – Oct 2025 · University of Missouri** - Postdoc. Led three RNA-seq projects on drought stress, built WGCNA co-expression networks and ran ¹³C-labelling studies of nutrient exchange. Won a research grant and mentored four students.
-*   **Nov 2018 – May 2022 · Hebrew University of Jerusalem** - Postdoc on fungus–plant–biocontrol transcriptomics; gene knockout, RNAi and overexpression in fungi and plants.
-*   **Jan 2017 – Oct 2018 · Volcani Center (ARO), Israel** - Postdoc on how fungal and oomycete pathogens infect crops, plus microbiome analysis with QIIME.
-*   **Oct 2012 – Sep 2016 · Hebrew University of Jerusalem** - PhD in Plant Sciences on how barley acclimates to heat and drought (degree awarded January 2018).
+*   **Feb 2019 – May 2022 · Hebrew University of Jerusalem** - Postdoc on fungus–plant–biocontrol transcriptomics; gene knockout, RNAi and overexpression in fungi and plants.
+*   **Jan 2018 – Jan 2019 · Volcani Center (ARO), Israel** - Postdoc on how fungal and oomycete pathogens infect crops, plus microbiome analysis with QIIME.
+*   **Oct 2012 – Jan 2018 · Hebrew University of Jerusalem** - PhD in Plant Sciences on how barley acclimates to heat and drought.
 
 More detail: [Research Experience](./research.md)
 
 ## Education
-*   **Ph.D. in Plant Science in Agriculture** - The Hebrew University of Jerusalem, Israel (2012–2016; awarded 2018)
+*   **Ph.D. in Plant Science in Agriculture** - The Hebrew University of Jerusalem, Israel (2012–2018)
 *   **Post Graduate Program in Artificial Intelligence and Machine Learning** - The University of Texas at Austin, with Great Learning (2023–2024)
 *   **Master of Technology in Biotechnology** - Indian Institute of Technology (IIT) Guwahati, India (2010–2012)
 *   **Bachelor of Technology in Biotechnology** - National Institute of Technology (NIT) Durgapur, India (2006–2010)
