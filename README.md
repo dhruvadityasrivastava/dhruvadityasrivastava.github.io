@@ -16,6 +16,9 @@ Computational plant–microbe scientist with 13+ years of research in India, Isr
 ## What I work on
 
 ### Biologicals & Nutrition
+
+![Gloved hand holding a multi-well plate of green leaf discs in the lab](Img_D/leaf_disc_plate.jpg)
+
 I study how soil microbes and inoculants trade nutrients with crops and help them cope with stress. At Penn State I look at how plant nutrition shapes the support maize gets from arbuscular mycorrhizal fungi. At Missouri I ran ¹³C-labelling studies of carbon and nutrient exchange in mycorrhizal networks and led three RNA-seq projects on drought stress. Before that, in Israel, I worked on the grey-mould fungus *Botrytis cinerea* and on the biocontrol yeast *Pseudozyma aphidis*.
 
 ### Data Science & Ag R&D
