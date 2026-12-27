@@ -38,7 +38,7 @@ I turn plant data into decisions: randomised greenhouse and field trials, analys
 *   **Oct 2025 – now · Penn State University** - Postdoc on maize and arbuscular mycorrhizal fungi in the Gates Foundation–funded ENSA project: machine learning on RNA-seq and metabolomics data to predict root colonization, and genetics to improve nutrient uptake.
 *   **Jul 2022 – Oct 2025 · University of Missouri** - Postdoc. Led three RNA-seq projects on drought stress, built WGCNA co-expression networks and ran ¹³C-labelling studies of nutrient exchange. Won a research grant and mentored four students.
 *   **Feb 2019 – May 2022 · Hebrew University of Jerusalem** - Postdoc on fungus–plant–biocontrol transcriptomics; gene knockout, RNAi and overexpression in fungi and plants.
-*   **Jan 2018 – Jan 2019 · Volcani Center (ARO), Israel** - Postdoc on how fungal and oomycete pathogens infect crops, plus microbiome analysis with QIIME.
+*   **Jan 2018 – Jan 2019 · Volcani Center (ARO), Israel** - Postdoc on how fungal and oomycete pathogens infect crops, plus microbiome analysis with QIIME. PBC Scholarship.
 *   **Oct 2012 – Jan 2018 · Hebrew University of Jerusalem** - PhD in Plant Sciences on how barley acclimates to heat and drought.
 
 More detail: [Research Experience](./research.md)
@@ -50,12 +50,14 @@ More detail: [Research Experience](./research.md)
 *   **Bachelor of Technology in Biotechnology** - National Institute of Technology (NIT) Durgapur, India (2006–2010)
 
 ## Awards & Grants
+*   PBC Scholarship, held during my postdoc at the Volcani Center (ARO), Israel.
 *   Awarded a postdoctoral research grant (USD 1,500) for a project on nutrient resource allocation in mycorrhizal networks (December 2022).
 
 ## Conference Presentations
 *   11 talks and 20 posters at international conferences in Israel, the USA and Europe.
 
 ## Latest
+*   **Upcoming talk: PAG 34 (10 January 2027, San Diego).** "Climate-Resilient Crops with Improved Phosphorus Efficiency through Beneficial Fungal Interactions", in the "International Collaboration for Future Proofing Plants" workshop at the Plant and Animal Genome Conference. Sunday, 2:20 PM, Pacific A. [See the program](https://plan.core-apps.com/pag34/event/0588a95fd890049a88689ef875264e7b)
 *   **Preprint (Feb 2026).** With Nishtha Srivastava and Johannes Faber: a physics-informed deep-learning model that tells earthquakes, quarry blasts and noise apart, with 97.56% accuracy. [Read on arXiv](https://arxiv.org/abs/2602.15993)
 *   **Talk at the CRRB conference (May 2026).** "Root nutrition acquired by Arbuscular Mycorrhiza (AM) Fungi", presented at Penn State's Center for Root and Rhizosphere Biology, from my work in Dr. Ruairidh Sawers' lab.
 *   **Two open-source AI tools (Sep 2026).** [Hallucination Check](https://github.com/dhruvadityasrivastava/hallucination-check) scores whether an AI answer holds up. [analysis-brief](https://github.com/dhruvadityasrivastava/analysis-brief), built with Nishtha Srivastava, turns big tables and logs into a one-page brief.

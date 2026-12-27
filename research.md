@@ -17,6 +17,7 @@
 *   Studying how plant nutrition shapes the way arbuscular mycorrhizal fungi help maize cope with abiotic stress.
 *   Combining greenhouse and field trials with ionomics, ¹³C labelling, RNA-seq and network analysis.
 *   Presented "Root nutrition acquired by Arbuscular Mycorrhiza (AM) Fungi" at Penn State's Center for Root and Rhizosphere Biology (CRRB) conference, May 2026.
+*   Upcoming talk: "Climate-Resilient Crops with Improved Phosphorus Efficiency through Beneficial Fungal Interactions", Plant and Animal Genome Conference (PAG 34), San Diego, 10 January 2027. [See the program](https://plan.core-apps.com/pag34/event/0588a95fd890049a88689ef875264e7b)
 
 ### Post-Doctoral Researcher | University of Missouri, Columbia, MO (July 2022–October 2025)
 *   Led three RNA-seq projects on drought stress end to end, including complex drought-stress RNA sequencing data analysis.
@@ -35,6 +36,7 @@
 *   Deciphered pathogenicity mechanisms of phytopathogenic fungi and oomycetes using molecular and bioinformatic approaches.
 *   Conducted microbiome sampling and bioinformatic analysis using QIIME.
 *   Performed in vitro RNA synthesis and 18S RNA analysis.
+*   Held the PBC Scholarship.
 
 ## Theses
 *   **PhD, The Hebrew University of Jerusalem (2012–2018):** Barley acclimation to heat and drought stress using proteomics and protein biochemistry.
